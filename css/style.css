@@ -1,0 +1,35 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: lightgray;
+  font-family: arial, sans-serif;
+  padding: 20px;
+}
+
+ul, ol {
+padding-left: 24px;
+}
+
+.modelo {
+  color: darkgreen;
+  width: 200px;
+  padding: 10px;
+  border: 2px solid darkgreen;
+  margin-bottom: 8px;
+}
+
+h1 {
+  color: darkgreen;
+  margin-bottom: 8px;
+}
+
+h2 {
+  margin-top: 24px;
+  margin-bottom: 8px;
+}
+
+a {
+  color: darkgreen;
+}
