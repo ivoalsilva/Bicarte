@@ -1,0 +1,23 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--cor-primaria);
+    color: var(--cor-texto-claro);
+    padding: 16px 24px;
+}
+
+header h1, header a {
+    color: var(--cor-texto-claro)
+}
+
+nav ul {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+    padding-left: 0;
+}
+
+header a {
+    text-decoration: none;
+}
