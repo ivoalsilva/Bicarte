@@ -1,0 +1,21 @@
+h1 {
+    font-family: var(--font-size-3xl);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+h2 {
+    font-family: var(--font-size-2xl);
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+h3 {
+    font-family: var(--font-size-xl);
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+p {
+    max-width: 65ch;
+}
